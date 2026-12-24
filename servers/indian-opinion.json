@@ -1,0 +1,6 @@
+{
+    "name": "indian-opinion",
+    "repo_url": "https://github.com/IndianOpinion/mcp",
+    "transport": "http",
+    "url": "https://indianopinion.org/mcp"
+}
